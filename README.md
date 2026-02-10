@@ -15,7 +15,7 @@
 
 - 🎓 **B.Tech in CSE (AI/ML)** from G. L. Bajaj Institute | GPA: **8.1/10** | Graduating 2026
 - 💼 Currently **Software Engineering Intern @ AdvantageClub.ai** | Building automated testing frameworks & CI/CD pipelines
-- 🏗️ **3+ internships** at AdvantageClub.ai, eGenome.ai etc.
+- 🏗️ **4+ internships** at AdvantageClub.ai, eGenome.ai etc.
 - 💡 **Reduced deployment failures by 50%** through robust CI/CD automation
 - ⚡ Built systems handling **10K+ daily API requests** with **99.9% uptime**
 - 🎯 Passionate about **Backend Development, Cloud Architecture & MLOps**
